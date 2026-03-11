@@ -1,0 +1,37 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6fc;
+}
+
+header{
+background:#1f6de2;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.content{
+padding:40px;
+}
+
+input{
+padding:8px;
+width:250px;
+}
+
+button{
+padding:10px 20px;
+background:#1f6de2;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+margin:5px;
+}
+
+#output{
+margin-top:20px;
+font-size:18px;
+font-weight:bold;
+}
